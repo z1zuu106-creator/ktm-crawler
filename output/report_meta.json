@@ -1,13 +1,13 @@
 {
-  "todayDateStr": "20261129",
-  "prevDateStr": "20261128",
-  "prev2DateStr": "20261127",
-  "prevLabel": "11/28(전일)",
-  "todayLabel": "11/29(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261129.xlsx",
-  "totalToday": 1094,
+  "todayDateStr": "20261130",
+  "prevDateStr": "20261129",
+  "prev2DateStr": "20261128",
+  "prevLabel": "11/29(전일)",
+  "todayLabel": "11/30(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261130.xlsx",
+  "totalToday": 1095,
   "summary": {
-    "newCount": 22,
+    "newCount": 23,
     "hiddenCount": 0,
     "changedCount": 0,
     "newPlans": [
@@ -208,6 +208,15 @@
         "qos": null,
         "당일": 4900,
         "bigo": "출시: 11/2"
+      },
+      {
+        "operator": "우리WON모바일",
+        "plan_name": "우리WON LTE 데이터쉐어링",
+        "network_type": "LTE",
+        "data": "데이터쉐어링 전용",
+        "qos": null,
+        "당일": 0,
+        "bigo": "출시: 11/30"
       }
     ],
     "hiddenPlans": [],
