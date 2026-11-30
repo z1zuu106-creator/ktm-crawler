@@ -5,11 +5,11 @@
   "prevLabel": "11/29(전일)",
   "todayLabel": "11/30(당일)",
   "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261130.xlsx",
-  "totalToday": 1095,
+  "totalToday": 1097,
   "summary": {
-    "newCount": 23,
+    "newCount": 25,
     "hiddenCount": 0,
-    "changedCount": 0,
+    "changedCount": 2,
     "newPlans": [
       {
         "operator": "KT M모바일",
@@ -184,6 +184,24 @@
       },
       {
         "operator": "스카이라이프",
+        "plan_name": "5G 모두 충분 안심 15GB+",
+        "network_type": "5G",
+        "data": 15,
+        "qos": "400kbps",
+        "당일": 21900,
+        "bigo": "출시: 11/30"
+      },
+      {
+        "operator": "스카이라이프",
+        "plan_name": "5G 모두 충분 안심 20GB+",
+        "network_type": "5G",
+        "data": 20,
+        "qos": "400kbps",
+        "당일": 36900,
+        "bigo": "출시: 11/30"
+      },
+      {
+        "operator": "스카이라이프",
         "plan_name": "데이터 충분 2.2GB+/100분",
         "network_type": "LTE",
         "data": 2.2,
@@ -220,6 +238,21 @@
       }
     ],
     "hiddenPlans": [],
-    "changedPlans": []
+    "changedPlans": [
+      {
+        "operator": "스카이라이프",
+        "plan_name": "5G 통화 충분 20GB",
+        "전일": 25900,
+        "당일": 20900,
+        "gap": -5000
+      },
+      {
+        "operator": "스카이라이프",
+        "plan_name": "5G 통화 충분 30GB",
+        "전일": 29900,
+        "당일": 23900,
+        "gap": -6000
+      }
+    ]
   }
 }
