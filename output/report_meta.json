@@ -1,11 +1,11 @@
 {
-  "todayDateStr": "20261202",
-  "prevDateStr": "20261201",
-  "prev2DateStr": "20261130",
-  "prevLabel": "12/1(전일)",
-  "todayLabel": "12/2(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261202.xlsx",
-  "totalToday": 1097,
+  "todayDateStr": "20261203",
+  "prevDateStr": "20261202",
+  "prev2DateStr": "20261201",
+  "prevLabel": "12/2(전일)",
+  "todayLabel": "12/3(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261203.xlsx",
+  "totalToday": 1091,
   "summary": {
     "newCount": 1,
     "hiddenCount": 17,
@@ -23,106 +23,106 @@
     ],
     "hiddenPlans": [
       {
-        "operator": "유모바일",
-        "plan_name": "[휴대폰] 5G (125GB+/통화기본) [혜택형]",
+        "operator": "우리WON모바일",
+        "plan_name": "우리WON 5G 11GB",
         "network_type": "5G",
-        "전일": 65000
+        "전일": 15900
       },
       {
-        "operator": "유모바일",
-        "plan_name": "[휴대폰] 5G (95GB+/통화기본) [혜택형]",
+        "operator": "우리WON모바일",
+        "plan_name": "우리WON 5G 125GB+",
         "network_type": "5G",
-        "전일": 63000
+        "전일": 42100
       },
       {
-        "operator": "유모바일",
-        "plan_name": "[휴대폰] 5G 스페셜 [혜택형]",
+        "operator": "우리WON모바일",
+        "plan_name": "우리WON 5G 4GB",
         "network_type": "5G",
-        "전일": 69000
-      },
-      {
-        "operator": "유모바일",
-        "plan_name": "[휴대폰] LTE 스페셜 [혜택형]",
-        "network_type": "LTE",
-        "전일": 49000
-      },
-      {
-        "operator": "유모바일",
-        "plan_name": "[휴대폰] LTE 스페셜 플러스 [혜택형]",
-        "network_type": "LTE",
-        "전일": 65900
-      },
-      {
-        "operator": "유모바일",
-        "plan_name": "PAY (100GB+/통화기본)",
-        "network_type": "LTE",
-        "전일": 40600
+        "전일": 8900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 사장님 LTE 15GB+",
+        "plan_name": "우리WON 5G 50GB+",
         "network_type": "5G",
-        "전일": 18200
+        "전일": 37900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 삼성월렛머니 자급제 5G 125GB+",
+        "plan_name": "우리WON 5G 6GB",
         "network_type": "5G",
-        "전일": 46100
+        "전일": 10900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 삼성월렛머니 자급제 5G 50GB+",
+        "plan_name": "우리WON 5G 8GB",
         "network_type": "5G",
-        "전일": 41900
+        "전일": 12900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 삼성월렛머니 자급제 5G 95GB+",
+        "plan_name": "유독 플러스 15GB+",
         "network_type": "5G",
-        "전일": 44900
+        "전일": 22900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리WON 셀럽 15GB+",
-        "network_type": "5G",
-        "전일": 20000
-      },
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리 멤버십 데이터 업 LTE 10GB+",
+        "plan_name": "우리WON 직장인 LTE 10GB+",
         "network_type": "LTE",
-        "전일": 18000
+        "전일": 19100
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 멤버십 데이터 업 LTE 17GB+",
+        "plan_name": "우리WON LTE 100GB+",
         "network_type": "LTE",
-        "전일": 19500
+        "전일": 39000
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 사장님 LTE 71GB+",
+        "plan_name": "우리WON LTE 10GB+",
         "network_type": "LTE",
-        "전일": 29700
+        "전일": 19100
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리 삼성월렛머니 자급제 100GB+",
+        "plan_name": "우리WON LTE 3GB",
         "network_type": "LTE",
-        "전일": 42000
+        "전일": 7900
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리WON 셀럽 71GB+",
+        "plan_name": "우리WON LTE 71GB+",
         "network_type": "LTE",
-        "전일": 30000
+        "전일": 33000
       },
       {
         "operator": "우리WON모바일",
-        "plan_name": "우리WON LTE 데이터쉐어링",
+        "plan_name": "우리WON LTE 시니어 2GB+",
         "network_type": "LTE",
-        "전일": 0
+        "전일": 8900
+      },
+      {
+        "operator": "우리WON모바일",
+        "plan_name": "우리WON LTE 시니어 4GB+",
+        "network_type": "LTE",
+        "전일": 10900
+      },
+      {
+        "operator": "우리WON모바일",
+        "plan_name": "유독 플러스 100GB+",
+        "network_type": "LTE",
+        "전일": 40500
+      },
+      {
+        "operator": "우리WON모바일",
+        "plan_name": "유독 플러스 71GB+",
+        "network_type": "LTE",
+        "전일": 35000
+      },
+      {
+        "operator": "우리WON모바일",
+        "plan_name": "유독 플러스 7GB+",
+        "network_type": "LTE",
+        "전일": 18900
       }
     ],
     "changedPlans": []
