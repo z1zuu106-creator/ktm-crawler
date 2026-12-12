@@ -1,10 +1,10 @@
 {
-  "todayDateStr": "20261211",
-  "prevDateStr": "20261210",
-  "prev2DateStr": "20261209",
-  "prevLabel": "12/10(전일)",
-  "todayLabel": "12/11(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261211.xlsx",
+  "todayDateStr": "20261212",
+  "prevDateStr": "20261211",
+  "prev2DateStr": "20261210",
+  "prevLabel": "12/11(전일)",
+  "todayLabel": "12/12(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261212.xlsx",
   "totalToday": 1092,
   "summary": {
     "newCount": 1,
