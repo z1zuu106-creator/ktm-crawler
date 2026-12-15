@@ -1,16 +1,61 @@
 {
-  "todayDateStr": "20261214",
-  "prevDateStr": "20261213",
-  "prev2DateStr": "20261212",
-  "prevLabel": "12/13(전일)",
-  "todayLabel": "12/14(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261214.xlsx",
-  "totalToday": 1092,
+  "todayDateStr": "20261215",
+  "prevDateStr": "20261214",
+  "prev2DateStr": "20261213",
+  "prevLabel": "12/14(전일)",
+  "todayLabel": "12/15(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261215.xlsx",
+  "totalToday": 1097,
   "summary": {
-    "newCount": 1,
+    "newCount": 6,
     "hiddenCount": 0,
     "changedCount": 0,
     "newPlans": [
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] 5G (125GB+/통화기본) [혜택형]",
+        "network_type": "5G",
+        "data": 125,
+        "qos": "5Mbps",
+        "당일": 65000,
+        "bigo": "출시: 12/1"
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] 5G (95GB+/통화기본) [혜택형]",
+        "network_type": "5G",
+        "data": 95,
+        "qos": "3Mbps",
+        "당일": 63000,
+        "bigo": "출시: 12/1"
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] 5G 스페셜 [혜택형]",
+        "network_type": "5G",
+        "data": 150,
+        "qos": "5Mbps",
+        "당일": 69000,
+        "bigo": "출시: 12/1"
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] LTE 스페셜 [혜택형]",
+        "network_type": "LTE",
+        "data": "11GB+일 2GB",
+        "qos": "3Mbps",
+        "당일": 49000,
+        "bigo": "출시: 12/1"
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] LTE 스페셜 플러스 [혜택형]",
+        "network_type": "LTE",
+        "data": 100,
+        "qos": "5Mbps",
+        "당일": 65900,
+        "bigo": "출시: 12/1"
+      },
       {
         "operator": "유모바일",
         "plan_name": "LTE 스페셜 플러스 [혜택형]",
