@@ -1,14 +1,14 @@
 {
-  "todayDateStr": "20261217",
-  "prevDateStr": "20261216",
-  "prev2DateStr": "20261215",
-  "prevLabel": "12/16(전일)",
-  "todayLabel": "12/17(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261217.xlsx",
+  "todayDateStr": "20261218",
+  "prevDateStr": "20261217",
+  "prev2DateStr": "20261216",
+  "prevLabel": "12/17(전일)",
+  "todayLabel": "12/18(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261218.xlsx",
   "totalToday": 1092,
   "summary": {
     "newCount": 6,
-    "hiddenCount": 5,
+    "hiddenCount": 0,
     "changedCount": 0,
     "newPlans": [
       {
@@ -66,38 +66,7 @@
         "bigo": "출시: 12/1"
       }
     ],
-    "hiddenPlans": [
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리 사장님 LTE 15GB+",
-        "network_type": "5G",
-        "전일": 18200
-      },
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리WON 든든동행 LTE 15GB+",
-        "network_type": "5G",
-        "전일": 18200
-      },
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리 사장님 LTE 71GB+",
-        "network_type": "LTE",
-        "전일": 29700
-      },
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리WON 든든동행 LTE 71GB+",
-        "network_type": "LTE",
-        "전일": 29700
-      },
-      {
-        "operator": "우리WON모바일",
-        "plan_name": "우리WON 든든동행 LTE 7GB+",
-        "network_type": "LTE",
-        "전일": 14500
-      }
-    ],
+    "hiddenPlans": [],
     "changedPlans": []
   }
 }
