@@ -1,14 +1,14 @@
 {
-  "todayDateStr": "20261223",
-  "prevDateStr": "20261222",
-  "prev2DateStr": "20261221",
-  "prevLabel": "12/22(전일)",
-  "todayLabel": "12/23(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261223.xlsx",
-  "totalToday": 1103,
+  "todayDateStr": "20261224",
+  "prevDateStr": "20261223",
+  "prev2DateStr": "20261222",
+  "prevLabel": "12/23(전일)",
+  "todayLabel": "12/24(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261224.xlsx",
+  "totalToday": 1098,
   "summary": {
     "newCount": 9,
-    "hiddenCount": 0,
+    "hiddenCount": 5,
     "changedCount": 0,
     "newPlans": [
       {
@@ -93,7 +93,38 @@
         "bigo": "출시: 12/18"
       }
     ],
-    "hiddenPlans": [],
+    "hiddenPlans": [
+      {
+        "operator": "유모바일",
+        "plan_name": "플러스알파 (15GB+/통화기본)",
+        "network_type": "LTE",
+        "전일": 22500
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "플러스알파 (1GB+/통화기본)",
+        "network_type": "LTE",
+        "전일": 11500
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "플러스알파 (4.5GB+/통화기본)",
+        "network_type": "LTE",
+        "전일": 15500
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "플러스알파 (71GB+/통화기본)",
+        "network_type": "LTE",
+        "전일": 34600
+      },
+      {
+        "operator": "유모바일",
+        "plan_name": "플러스알파 (7GB+/통화기본)",
+        "network_type": "LTE",
+        "전일": 17500
+      }
+    ],
     "changedPlans": []
   }
 }
