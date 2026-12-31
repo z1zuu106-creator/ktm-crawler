@@ -1,15 +1,15 @@
 {
-  "todayDateStr": "20261230",
-  "prevDateStr": "20261229",
-  "prev2DateStr": "20261228",
-  "prevLabel": "12/29(전일)",
-  "todayLabel": "12/30(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261230.xlsx",
+  "todayDateStr": "20261231",
+  "prevDateStr": "20261230",
+  "prev2DateStr": "20261229",
+  "prevLabel": "12/30(전일)",
+  "todayLabel": "12/31(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20261231.xlsx",
   "totalToday": 1098,
   "summary": {
     "newCount": 9,
     "hiddenCount": 0,
-    "changedCount": 0,
+    "changedCount": 1,
     "newPlans": [
       {
         "operator": "유모바일",
@@ -94,6 +94,14 @@
       }
     ],
     "hiddenPlans": [],
-    "changedPlans": []
+    "changedPlans": [
+      {
+        "operator": "유모바일",
+        "plan_name": "[휴대폰] LTE (7GB+/통화기본)",
+        "전일": 33000,
+        "당일": 39900,
+        "gap": 6900
+      }
+    ]
   }
 }
