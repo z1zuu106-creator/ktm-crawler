@@ -1,60 +1,17 @@
 {
-  "todayDateStr": "20270101",
-  "prevDateStr": "20261231",
-  "prev2DateStr": "20261230",
-  "prevLabel": "12/31(전일)",
-  "todayLabel": "1/1(당일)",
-  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20270101.xlsx",
+  "todayDateStr": "20270102",
+  "prevDateStr": "20270101",
+  "prev2DateStr": "20261231",
+  "prevLabel": "1/1(전일)",
+  "todayLabel": "1/2(당일)",
+  "excelPath": "/__w/ktm-crawler/ktm-crawler/output/요금제현황_20270102.xlsx",
   "totalToday": 1091,
   "summary": {
     "newCount": 0,
-    "hiddenCount": 7,
+    "hiddenCount": 0,
     "changedCount": 0,
     "newPlans": [],
-    "hiddenPlans": [
-      {
-        "operator": "KT M모바일",
-        "plan_name": "5G 모두다 맘껏 110GB+(웨이브 광고형)",
-        "network_type": "5G",
-        "전일": 43600
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "5G 모두다 맘껏 200GB+(웨이브 광고형)",
-        "network_type": "5G",
-        "전일": 49800
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "모두다 맘껏 15GB+(웨이브 광고형)",
-        "network_type": "5G",
-        "전일": 23200
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "모두다 맘껏 100GB+(웨이브 광고형)",
-        "network_type": "LTE",
-        "전일": 40400
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "모두다 맘껏 10GB+(웨이브 광고형)",
-        "network_type": "LTE",
-        "전일": 20700
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "모두다 맘껏 11GB+(웨이브 광고형)",
-        "network_type": "LTE",
-        "전일": 35200
-      },
-      {
-        "operator": "KT M모바일",
-        "plan_name": "모두다 맘껏 7GB+(웨이브 광고형)",
-        "network_type": "LTE",
-        "전일": 18000
-      }
-    ],
+    "hiddenPlans": [],
     "changedPlans": []
   }
 }
